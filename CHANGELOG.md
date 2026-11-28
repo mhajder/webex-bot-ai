@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.3.3](https://github.com/mhajder/webex-bot-ai/compare/v0.3.2...v0.3.3) (2026-11-28)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** support sentry-sdk 3 ([3be2953](https://github.com/mhajder/webex-bot-ai/commit/3be29538efc8e4193a754363dc591378c1d2893a))
+
+
+### 📦 Build
+
+* **deps:** bump astral-sh/uv ([#17](https://github.com/mhajder/webex-bot-ai/issues/17)) ([9c0cb47](https://github.com/mhajder/webex-bot-ai/commit/9c0cb47dece61e7a7a7915c420f4a8af071c58d6))
+* **deps:** bump litellm to 1.108.20 ([75a62e6](https://github.com/mhajder/webex-bot-ai/commit/75a62e6ab03d696b6a2176fd45ce723e70412bd2))
+* **deps:** pin litellm below 1.109 ([644cc24](https://github.com/mhajder/webex-bot-ai/commit/644cc24c4d1a5c6a4e0b3848b9088ab88520082f))
+* **docker:** harden runtime image and precompile bytecode ([3e3deac](https://github.com/mhajder/webex-bot-ai/commit/3e3deac1081f82a2c9a033c635fd18a1f4950760))
+
+
+### 🧪 Tests
+
+* add pytest suite, coverage config, and pre-commit hook ([abf482b](https://github.com/mhajder/webex-bot-ai/commit/abf482bf67c504169a4f97b8e518907054cf2a98))
+
 ## [0.3.2](https://github.com/mhajder/webex-bot-ai/compare/v0.3.1...v0.3.2) (2026-11-12)
 
 
