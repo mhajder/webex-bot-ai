@@ -205,12 +205,12 @@ Configure Sentry via environment variables:
 |----------|-------------|---------|
 | `SENTRY_DSN` | Sentry DSN (enables Sentry when set) | - |
 | `SENTRY_TRACES_SAMPLE_RATE` | Trace sampling rate (0.0-1.0) | `0.1` |
-| `SENTRY_SEND_DEFAULT_PII` | Include PII in events: user emails/names, LLM prompts and responses, INFO log breadcrumbs | `false` |
+| `SENTRY_SEND_DEFAULT_PII` | Include PII in events: user emails/names, LLM prompts and responses, HTTP bodies, stack frame variables, INFO log breadcrumbs. Secret-looking variable names (password, token, key) stay filtered | `false` |
 | `SENTRY_ENVIRONMENT` | Environment name (e.g., `production`) | - |
 | `SENTRY_RELEASE` | Release/version identifier | Package version |
 | `SENTRY_PROFILE_SESSION_SAMPLE_RATE` | Profile session sampling rate | `0.1` |
-| `SENTRY_PROFILE_LIFECYCLE` | Profile lifecycle mode | `trace` |
-| `SENTRY_ENABLE_LOGS` | Enable logging integration | `true` |
+| `SENTRY_PROFILE_LIFECYCLE` | Profile lifecycle mode (`trace` or `manual`) | `trace` |
+| `SENTRY_ENABLE_LOGS` | Send application logs to Sentry Logs (WARNING and above, or INFO with PII on). Logged errors are always sent as events | `true` |
 
 Example configuration:
 
